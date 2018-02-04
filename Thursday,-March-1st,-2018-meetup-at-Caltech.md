@@ -26,6 +26,7 @@
 - Andrea: ask Nik if he'd like to make PyBeach announcement
 
 ### People to invite
+- (Marcy's friends)
 - Michael Ryabushkin (SoCal Python)
 - Nik Kantar (SoCal Python, PyBeach)
 - Sarah Bostwick (EmberConf talk)
