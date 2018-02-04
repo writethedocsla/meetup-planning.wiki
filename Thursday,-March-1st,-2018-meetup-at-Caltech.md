@@ -30,3 +30,4 @@
 - Sarah Bostwick (EmberConf talk)
 - Christine Corbett Moran (Caltech)
 - Gregor Martynus, Hoodie Girls
+- Justin Dorfman (StickerMule)
