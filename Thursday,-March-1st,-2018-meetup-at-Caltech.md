@@ -8,8 +8,9 @@
 ### Logistics (unresolved)
 - Jen: bring food 
 - Marcy: get easels
-- Andrea: bring WTD stickers
 - Marcy & Andrea: secure talk
+- Andrea: bring WTD stickers
+- Andrea: follow-up with Machiko, confirm April meetup
 
 ### Speaker logistics (unresolved)
 - Format: 30-40 minutes, with Q&A
@@ -20,9 +21,9 @@
 
 ### Announcements
 - WTD Portland conference
-- WTD LA April event
-(Machiko, Reaction Commerce in April? presentation: integrating Algolia DocSearch)
-4/5, 4/12, 4/19, 4/26?
+- WTD LA April event: to be hosted by Machiko Yasuda
+(Reaction Commerce, presentation: _Integrating Algolia DocSearch_)
+(Prospective date: 4/5, 4/12, 4/19, or 4/26)
 - Andrea: ask Lan if she'd like to make SCaLE announcement
 - Andrea: ask Nik if he'd like to make PyBeach announcement
 
