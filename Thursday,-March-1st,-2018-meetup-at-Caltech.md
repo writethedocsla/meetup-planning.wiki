@@ -1,5 +1,5 @@
 ### Logistics (established)
-- [Meetup page](https://www.meetup.com/Write-the-Docs-Los-Angeles/events/247164479/)
+- **[Meetup page](https://www.meetup.com/Write-the-Docs-Los-Angeles/events/247164479/)**
 - **Primary organizer: Marcy**
 - Location: Caltech, Morrisroe Building
 - Parking: street
@@ -14,7 +14,8 @@
 ### Speaker logistics (unresolved)
 - Format: 30-40 minutes, with Q&A
 - Marcy: contact Aleksey, sys admin
-- Marcy & Andrea: prepare a back-up talk (as contingency plan)
+- Marcy: prepare a back-up talk (as contingency plan)
+- Andrea: prepare a back-up talk (_Contributing to WTD website repo_)
 - Andrea: contact Lan, make announcement at [2/8/18 SGV Linux Users Group](https://www.meetup.com/SGVTech/events/zvpphlyxdblb/) meetup
 
 ### Announcements
